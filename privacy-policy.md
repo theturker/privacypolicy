@@ -65,6 +65,6 @@ Bu gizlilik politikası zaman zaman güncellenebilir. Güncellemeler bu sayfa ü
 
 Gizlilik politikası ile ilgili sorularınız için aşağıdaki e-posta adresinden iletişime geçebilirsiniz:
 
-📩 E-posta: apphavenstudio@gmail.com
+ E-posta: apphavenstudio@gmail.com
 
 ⸻
